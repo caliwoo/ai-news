@@ -1,32 +1,30 @@
 {
- "actualizado_utc": "2026-11-30T03:18:15Z",
- "actualizado_pty": "dom 29 nov 22:18 PTY",
+ "actualizado_utc": "2026-11-30T03:21:25Z",
+ "actualizado_pty": "dom 29 nov 22:21 PTY",
  "errores": [],
  "cambios": [
-  "satélite: cuadro IR nuevo dom 29 nov 22:15 PTY",
-  "GFS: ciclo nuevo 20261129 18z",
-  "HYCOM: init nueva 2026112812"
+  "satélite: cuadro IR nuevo dom 29 nov 22:20 PTY"
  ],
  "satelite": {
   "fuente": "SERVIR.net GOES-19 banda 14 IR + GLM (CATHALAC)",
   "metodo": "soap.php?dir=goes16-ir14 / goes16-glm; extensión del mapa xmin=-121 ymin=-2.2 xmax=-44.9 ymax=33.2",
-  "ir_archivo": "https://www.servir.net//images/imageviewer/goes16/ir14/2026.11.30.03.15.cathalac-goes19-ir14-clouds.png",
-  "ir_utc": "2026-11-30T03:15:00Z",
-  "ir_pty": "dom 29 nov 22:15 PTY",
-  "glm_archivo": "https://www.servir.net//images/imageviewer/goes16/glm/2026.11.30.03.15.cathalac-goes19-glm-clouds.png",
-  "glm_utc": "2026-11-30T03:15:00Z",
-  "glm_pty": "dom 29 nov 22:15 PTY",
+  "ir_archivo": "https://www.servir.net//images/imageviewer/goes16/ir14/2026.11.30.03.20.cathalac-goes19-ir14-clouds.png",
+  "ir_utc": "2026-11-30T03:20:00Z",
+  "ir_pty": "dom 29 nov 22:20 PTY",
+  "glm_archivo": "https://www.servir.net//images/imageviewer/goes16/glm/2026.11.30.03.20.cathalac-goes19-glm-clouds.png",
+  "glm_utc": "2026-11-30T03:20:00Z",
+  "glm_pty": "dom 29 nov 22:20 PTY",
   "km_por_pixel": 4.2,
   "isla_pixel": "despejado (negro)",
   "max_10km": "despejado (negro)",
   "max_50km": "despejado (negro)",
   "ciudad_pixel": "despejado (negro)",
-  "glm_mas_cercano_km": 520,
-  "glm_mas_cercano": "5.17N 75.84W",
+  "glm_mas_cercano_km": 517,
+  "glm_mas_cercano": "5.20N 75.84W",
   "glm_px_50km": 0,
   "glm_px_150km": 0,
   "nuevo_cuadro": true,
-  "revisado_utc": "2026-11-30T03:18:23Z"
+  "revisado_utc": "2026-11-30T03:21:32Z"
  },
  "nhc": {
   "pyee79": {
@@ -77,7 +75,7 @@
   "nota": "La zona PMZ117 incluye la costa de Colombia: 'mares 3–5 ft' es para toda la zona, no una medida en la ruta Amador–Contadora. Comparar con GFS-Wave Hs en la ruta."
  },
  "modelos": {
-  "revisado_utc": "2026-11-30T03:18:15Z",
+  "revisado_utc": "2026-11-30T03:21:25Z",
   "errores": [],
   "gfs_mas_nuevo": "20261129 18z",
   "hycom_mas_nuevo": "2026112812"
@@ -88,10 +86,8 @@
   "ventana_base": "GFS 2026112918 + GFS-Wave mismo ciclo + HYCOM 2026112812",
   "ventana_calculada_utc": "2026-11-30T03:19:17Z"
  },
- "ultimo_cambio_utc": "2026-11-30T03:18:15Z",
+ "ultimo_cambio_utc": "2026-11-30T03:21:25Z",
  "ultimo_cambio": [
-  "satélite: cuadro IR nuevo dom 29 nov 22:15 PTY",
-  "GFS: ciclo nuevo 20261129 18z",
-  "HYCOM: init nueva 2026112812"
+  "satélite: cuadro IR nuevo dom 29 nov 22:20 PTY"
  ]
 }

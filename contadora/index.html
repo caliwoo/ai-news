@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amador → Contadora · tablero en vivo</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Amador → Contadora / Las Perlas</h1>
+    <p class="sub">Tablero en vivo del cruce (34,1 nm, 45 ft a motor 7,5 kt) · ventana hipotética mié 2 – sáb 5 dic 2026 · pronóstico de 10 días hasta el 9 dic · horas en hora de Panamá (PTY, UTC−5)</p>
+    <div id="status" class="status">Cargando datos…</div>
+  </div>
+</header>
+<main class="wrap">
+  <div id="errors"></div>
+  <section id="s-window"><h2>Ventana de salida a motor</h2><div class="body"></div></section>
+  <section id="s-sat"><h2>Satélite SERVIR GOES-19 IR + rayos GLM</h2><div class="body"></div></section>
+  <section id="s-cape"><h2>CAPE y cizalladura 0–6 km (GFS)</h2><div class="body"></div></section>
+  <section id="s-wind"><h2>Viento, ola y corriente en la ruta</h2><div class="body"></div></section>
+  <section id="s-nhc"><h2>NHC: mapas de superficie y PMZ117</h2><div class="body"></div></section>
+  <section id="s-fcst"><h2>Pronóstico de 10 días de Cali vs modelos</h2><div class="body"></div></section>
+  <section id="s-src"><h2>Fuentes, ciclos y límites</h2><div class="body"></div></section>
+</main>
+<footer class="wrap"><p>Página estática en GitHub Pages; los datos los actualiza una GitHub Action cada ~15 min (GitHub puede retrasar las corridas programadas). Nada aquí es una herramienta de navegación; no reemplaza el criterio del capitán. <a href="../">← AI NEWS</a></p></footer>
+<script src="app.js"></script>
+</body>
+</html>

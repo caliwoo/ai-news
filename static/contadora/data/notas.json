@@ -1,0 +1,126 @@
+{
+ "actualizado_pty": "Dom 29 nov 2026 21:56 PTY (veredicto de las 22:00)",
+ "fuente": "Rutina de Grok Bot cada 2 h (log.md / modelo.md). Este archivo NO lo cambia la Action de 15 min; se actualiza a mano o desde la rutina.",
+ "ventana_entregada": {
+  "base": "GFS 18z 29 nov + GFS-Wave 18z + HYCOM 12z 28 nov + CAPE GFS 18z (corrida de las 18:02 PTY)",
+  "resumen": "Todas las salidas son cruces a motor (7,5 kt). Mié 07:00 se abrió con el GFS 18z (viento máx en ruta 11,3 kt, racha 14,4, Hs 0,34 m; corriente contraria local −0,23 kt medio / −0,51 kt Contadora, se vence; ETA ~11:41–11:52): es la mejor salida del miércoles por margen de luz. Siguen abiertas mié 10:00 y 13:00; jue, vie y sáb a las 07:00, 10:00 y 13:00. Todas las de las 16:00 quedan fuera porque llegarían de noche (después del crepúsculo civil ~18:18). Jue 13:00 sigue siendo la mejor tarde por corriente a favor; mañanas con más margen de luz: sáb 07:00, jue 07:00, mié 07:00.",
+  "abiertas": [
+   "Mié 07:00",
+   "Mié 10:00",
+   "Mié 13:00",
+   "Jue 07:00",
+   "Jue 10:00",
+   "Jue 13:00",
+   "Vie 07:00",
+   "Vie 10:00",
+   "Vie 13:00",
+   "Sáb 07:00",
+   "Sáb 10:00",
+   "Sáb 13:00"
+  ],
+  "cerradas": [
+   "Mié 16:00",
+   "Jue 16:00",
+   "Vie 16:00",
+   "Sáb 16:00 (llegada de noche)"
+  ]
+ },
+ "criterios": "Viento sostenido <15 kt, racha <20 kt, ola <1,5 m. Motor 7,5 kt; contraria a lo largo de la ruta <~1 kt se vence. El motor no relaja viento >15 kt ni racha >20 kt. ETA a motor no después del crepúsculo civil (~18:18; puesta de sol en Contadora 17:55 del 2 al 5 dic). Si a vela no se hacen 4 kt, motor. CAPE en ruta >1500 J/kg Y cizalladura 0–6 km ≥20 kt = hora no recomendable; CAPE >1500 con cizalladura <20 kt = riesgo de tormenta de pulso/tarde, sin descartar.",
+ "pronostico": [
+  {
+   "dia": "2026-11-29",
+   "etiqueta": "Dom 29",
+   "cali": "Lluvia ligera PM, ~30/26 °C, ~8 mm, casi segura",
+   "estado": "PARCIAL (veredicto 22:00)",
+   "evidencia": "Celda al borde de la isla 15:40–15:50, se fue antes de 17:40; lluvia fuerte/tormenta en la ciudad 13:41–15:00 (MPMG). 8 mm sin medir. Viento norte sí."
+  },
+  {
+   "dia": "2026-11-30",
+   "etiqueta": "Lun 30",
+   "cali": "Tormentas dispersas, 29/26, 12 mm",
+   "estado": "apoyado",
+   "evidencia": "CAPE GFS 18z en agua hasta 2030 J/kg de día con cizalladura ≤15,5 kt (pulso). PMZ117: tormentas aisladas PM."
+  },
+  {
+   "dia": "2026-12-01",
+   "etiqueta": "Mar 1",
+   "cali": "El más lluvioso, tormentas, 28/26, hasta 24 mm, 100 %",
+   "estado": "dudoso",
+   "evidencia": "Modelos daban mié 2 igual o más lluvioso; CAPE mar máx 1918 (menor que lun)."
+  },
+  {
+   "dia": "2026-12-02",
+   "etiqueta": "Mié 2",
+   "cali": "Lluvia ligera amainando, 28/27, 16 mm",
+   "estado": "no apoyado ('amainando')",
+   "evidencia": "Mapas NHC 24/48/72 h sostenían un mar 1–mié 2 húmedo; CAPE mié 00:00 1541 (alto, de noche), 06–18 máx 1104."
+  },
+  {
+   "dia": "2026-12-03",
+   "etiqueta": "Jue 3",
+   "cali": "Chubascos, 28/26, 13 mm",
+   "estado": "sin evidencia aún",
+   "evidencia": "CAPE en agua ≤716 jue–sáb (GFS 18z)."
+  },
+  {
+   "dia": "2026-12-04",
+   "etiqueta": "Vie 4",
+   "cali": "Lluvia más ligera, 29/28, 8 mm",
+   "estado": "sin evidencia aún",
+   "evidencia": "PMZ117 vie: golfo N–NE 10 kt."
+  },
+  {
+   "dia": "2026-12-05",
+   "etiqueta": "Sáb 5",
+   "cali": "Disminuyendo, 28/27, 6 mm, ~80 %",
+   "estado": "sin evidencia aún",
+   "evidencia": ""
+  },
+  {
+   "dia": "2026-12-06",
+   "etiqueta": "Dom 6",
+   "cali": "Chubascos ligeros, 29/27, 3 mm",
+   "estado": "sin evidencia aún",
+   "evidencia": ""
+  },
+  {
+   "dia": "2026-12-07",
+   "etiqueta": "Lun 7",
+   "cali": "Parcialmente nublado, 29/28, ~1 mm",
+   "estado": "sin evidencia aún",
+   "evidencia": ""
+  },
+  {
+   "dia": "2026-12-08",
+   "etiqueta": "Mar 8",
+   "cali": "Posible lluvia ligera, 29/28, 2 mm, ~60 %",
+   "estado": "sin evidencia aún",
+   "evidencia": ""
+  }
+ ],
+ "otras_afirmaciones": [
+  {
+   "cali": "Vientos del N bajando de ~18 km/h a un dígito al final de la semana 1",
+   "estado": "parcial (un solo ciclo)",
+   "evidencia": "GFS 18z en Contadora: 7 dic media 4,0 kt (máx 6,1) pero de ~306° (NO/ONO, no N); 8 dic media 8,0 kt, máx 14,5 racha 15,6 de ~296°. Vigilar."
+  },
+  {
+   "cali": "TSM 29–30 °C los 10 días",
+   "estado": "razonable",
+   "evidencia": ""
+  },
+  {
+   "cali": "UV extremo; mañanas más seguras en el agua más adelante",
+   "estado": "sin medir aquí",
+   "evidencia": ""
+  }
+ ],
+ "observado_hoy": "Dom 29 nov: mañana mayormente despejada; nubes desde ~13:30; 14:35–14:40 celda naranja al O/SO, isla bajo gris; 15:40–15:50 la celda alcanza el borde de la isla (verde en la isla, amarillo-naranja a ~4–8 km al S/SO). Sin GLM sobre la isla (más cercano ~125 km SE a 15:50). 17:40–17:55 la celda se fue; isla en gris. 19:40–19:55 isla despejada (negro en IR), golfo casi sin nubes; convección lejos (Chocó al SE, Coclé al O, S de Azuero); GLM más cercano 281–322 km SE. 21:40–21:55: isla y golfo despejados; GLM más cercano ~490 km. Observado real en la ciudad (METAR, no Contadora): Albrook MPMG lluvia fuerte 13:41, tormenta 14:10–15:00, máx 34/mín 27 °C; Tocumen MPTO chubascos en las cercanías 14–15 h sin lluvia en la estación. Lluvia en mm en Contadora: sin dato.",
+ "veredicto_22": {
+  "dia": "Dom 29 nov",
+  "resultado": "PARCIAL",
+  "texto": "Lluvia de tarde: hubo convección al borde de la isla (15:40–15:50) y lluvia fuerte/tormenta en la ciudad (Albrook MPMG 13:41–15:00); en la isla un chubasco breve es probable pero no medido. 'Ligera' y '~8 mm casi seguro': sin verificar (no hay mm medidos en Contadora; IMHPA del 29 aún sin publicar; no hay estación en Contadora). Temperatura ~30/26: sin dato en la isla; la ciudad marcó 34/25–27. Viento norte: se cumplió (N–NNO 11–12 kt de noche, GFS 18z / NDFD 01Z / PMZ117). Sin rayos GLM cerca de la isla en ningún cuadro revisado (más cercano ~125 km a las 15:50). Aprendizaje: la convección de tarde (CAPE extremo, cizalladura baja) se concentró en tierra y bahía/oeste; la isla quedó en el borde."
+ },
+ "conflictos": "PMZ117 dice mares 3–5 ft mié–vie para toda la zona (incluye Colombia); GFS-Wave da 0,31–0,45 m en la ruta. El conflicto se mantiene.",
+ "ndfd": "NDFD oceánico no se usa en este tablero (su 'waveh' es solo ola de viento, no Hs total, y no cubre mié–sáb completo)."
+}

@@ -11,17 +11,15 @@
   const rangeOf = (c) => (c == null ? "" : c < 500 ? "bajo" : c <= 1500 ? "moderado" : c <= 2500 ? "alto" : "extremo");
   let lastSig = null, lastChangeSeen = null, src = null;
 
-  async function resolveBase() {
+  async function candidates() {
+    const list = [];
     try {
       const r = await fetch(`https://api.github.com/repos/${REPO}/commits/${BRANCH}`, { headers: { Accept: "application/vnd.github.sha" }, cache: "no-store" });
-      if (r.ok) { const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) return { base: `https://raw.githubusercontent.com/${REPO}/${sha}/`, kind: "en vivo", sha }; }
+      if (r.ok) { const sha = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(sha)) list.push({ base: `https://raw.githubusercontent.com/${REPO}/${sha}/`, kind: "en vivo", sha }); }
     } catch (e) {}
-    try {
-      const b = `https://raw.githubusercontent.com/${REPO}/${BRANCH}/`;
-      const r = await fetch(b + "live.json?t=" + Date.now(), { cache: "no-store" });
-      if (r.ok) return { base: b, kind: "en vivo (caché raw ≤5 min)", bust: true };
-    } catch (e) {}
-    return { base: "data/", kind: "copia semilla del sitio (no en vivo)", bust: true };
+    list.push({ base: `https://raw.githubusercontent.com/${REPO}/${BRANCH}/`, kind: "en vivo (caché raw ≤5 min)", bust: true });
+    list.push({ base: "data/", kind: "copia semilla del sitio (no en vivo)", bust: true });
+    return list;
   }
   async function getJSON(s, f) {
     const r = await fetch(s.base + f + (s.bust ? "?t=" + Date.now() : ""), { cache: "no-store" });
@@ -31,14 +29,12 @@
   const img = (s, f) => s.base + f + (s.bust ? "?t=" + Date.now() : (s.sha ? "" : ""));
 
   async function load() {
-    let s, live, model, notas;
-    try {
-      s = await resolveBase();
-      [live, model, notas] = await Promise.all([getJSON(s, "live.json"), getJSON(s, "model.json").catch(() => ({})), getJSON(s, "notas.json").catch(() => null)]);
-    } catch (e) {
-      try { s = { base: "data/", kind: "copia semilla del sitio (no en vivo)", bust: true }; [live, model, notas] = await Promise.all([getJSON(s, "live.json"), getJSON(s, "model.json"), getJSON(s, "notas.json").catch(() => null)]); }
-      catch (e2) { $("#status").innerHTML = `<span class="pill no">No se pudieron cargar los datos: ${esc(e2.message)}</span>`; return; }
+    let s = null, live, model, notas, lastErr = null;
+    for (const c of await candidates()) {
+      try { live = await getJSON(c, "live.json"); s = c; break; } catch (e) { lastErr = e; }
     }
+    if (!s) { $("#status").innerHTML = `<span class="pill no">No se pudieron cargar los datos: ${esc(lastErr && lastErr.message)}</span>`; return; }
+    [model, notas] = await Promise.all([getJSON(s, "model.json").catch(() => ({})), getJSON(s, "notas.json").catch(() => null)]);
     src = s;
     const sig = live.actualizado_utc + "|" + (live.ultimo_cambio_utc || "");
     const changed = lastSig && lastSig !== sig && live.ultimo_cambio_utc && live.ultimo_cambio_utc !== lastChangeSeen;

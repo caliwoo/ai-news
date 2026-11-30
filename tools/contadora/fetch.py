@@ -593,8 +593,10 @@ def main():
             live["errores"].append(f"{key}: {type(e).__name__}: {e}")
             if prev.get(key):
                 live[key] = dict(prev[key], error=str(e), nota_error="valor anterior: falló la descarga en esta corrida")
-    if live.get("satelite", {}).get("nuevo_cuadro"):
-        live["cambios"].append("satélite: cuadro IR nuevo " + live["satelite"].get("ir_pty", ""))
+    S, P = live.get("satelite") or {}, prev.get("satelite") or {}
+    sig = lambda x: (x.get("isla_pixel"), x.get("max_10km"), x.get("max_50km"), bool(x.get("glm_px_150km")), bool(x.get("glm_px_50km")))
+    if S.get("nuevo_cuadro") and (not P or sig(S) != sig(P)):
+        live["cambios"].append(f"satélite {S.get('ir_pty', '')}: isla {S.get('isla_pixel')}, ≤10 km {S.get('max_10km')}, ≤50 km {S.get('max_50km')}, rayos <150 km: {'sí' if S.get('glm_px_150km') else 'no'}")
     for k, v in (live.get("nhc") or {}).items():
         if v.get("nueva_emision"):
             live["cambios"].append(f"NHC {k}: nueva emisión ({v.get('last_modified')})")

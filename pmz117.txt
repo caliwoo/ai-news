@@ -1,31 +1,30 @@
-PMZ117-101530-
+PMZ117-110400-
 East Panama and Colombia including the Gulf of Panama-
-721 PM PST Wed Dec 9 2026
+755 AM PST Thu Dec 10 2026
 
-.TONIGHT...N winds 10 to 15 kt. Seas 3 to 5 ft. Period
-14 seconds. Isolated showers and thunderstorms.
-.THU...NW to N winds 10 kt. Seas 3 to 5 ft. Period 14 seconds.
-Scattered showers and isolated thunderstorms through the day. 
-.THU NIGHT...N to NE winds 10 to 15 kt Gulf of Panama, and
-variable less than 5 kt Elsewhere. Seas 3 to 5 ft. Period 13 seconds.
-Isolated showers and thunderstorms.
+.TODAY...NW to N winds 10 kt. Seas 3 to 5 ft. Period 14 seconds.
+Scattered showers through the day. 
+.TONIGHT...N to NE winds 10 to 15 kt Gulf of Panama, and
+variable less than 5 kt Elsewhere. Seas 3 to 5 ft. Period
+13 seconds. Scattered showers and isolated tstms.
 .FRI...Gulf of Panama, N to NE winds 10 kt. Elsewhere, variable
 winds less than 5 kt, becoming W to NW 10 kt in the afternoon.
-Seas 3 to 5 ft in SW swell. Period 13 seconds. Isolated showers
-and thunderstorms.
-.FRI NIGHT...N to NE winds 10 kt. Seas 3 to 5 ft in SW swell. 
-Period 14 seconds. 
-.SAT...N winds 10 kt. Seas 3 to 5 ft in SW swell. Period 14 
-seconds.
-.SAT NIGHT...N to NE winds 10 kt. Seas 3 to 5 ft in SW swell. 
-Period 15 seconds. 
+Seas 3 to 5 ft. Period 13 seconds. Scattered showers through the
+day. 
+.FRI NIGHT...Gulf of Panama, N to NE winds 10 to 15 kt.
+Elsewhere, N winds 10 kt in the evening, becoming variable winds
+less than 5 kt. Seas 3 to 5 ft. Period 16 seconds. Scattered
+showers through the night. 
+.SAT...N winds 10 kt. Seas 3 to 5 ft. Period 14 seconds. 
+.SAT NIGHT...N to NE winds 10 kt. Seas 3 to 5 ft. Period
+15 seconds. 
 .SUN...N to NE winds 10 to 15 kt Gulf of Panama, and variable
 less than 5 kt Elsewhere. Seas 3 to 5 ft. Period 14 seconds. 
-.SUN NIGHT...N to NE winds 10 kt Gulf of Panama, and variable
-less than 5 kt Elsewhere. Seas 3 to 5 ft in SW swell. Period 16 
-seconds.
-.MON...SW to W winds 10 kt. Seas 3 to 5 ft in SW swell.
-Period 16 seconds.
-.MON NIGHT...N to NE winds 10 kt Gulf of Panama, and variable
-less than 5 kt Elsewhere. Seas 3 to 5 ft in SW swell. Period
+.SUN NIGHT...N to NE winds 10 to 15 kt Gulf of Panama, and
+variable less than 5 kt Elsewhere. Seas 3 to 5 ft. Period
+16 seconds. 
+.MON...N to NE winds 10 to 15 kt Gulf of Panama, and variable
+less than 5 kt Elsewhere. Seas 3 to 5 ft. Period 16 seconds. 
+.MON NIGHT...NW winds 10 kt Gulf of Panama, and variable less
+than 5 kt Elsewhere. Seas 3 to 5 ft in SW swell. Period
 18 seconds.

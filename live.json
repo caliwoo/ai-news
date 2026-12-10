@@ -1,39 +1,38 @@
 {
- "actualizado_utc": "2026-12-09T12:42:26Z",
- "actualizado_pty": "mié 9 dic 07:42 PTY",
+ "actualizado_utc": "2026-12-10T03:40:38Z",
+ "actualizado_pty": "mié 9 dic 22:40 PTY",
  "errores": [
-  "HYCOM 2026120812: 4 pasos fallaron (tau 39: [Errno -90] NetCDF: file not found: 'https://tds.hycom.org/thredds/dodsC/datasets/ESPC-D-V02/data/forecasts/US05)"
+  "HYCOM 2026120912: 1 pasos fallaron (tau 39: [Errno -90] NetCDF: file not found: 'https://tds.hycom.org/thredds/dodsC/datasets/ESPC-D-V02/data/forecasts/US05)"
  ],
  "cambios": [
-  "satélite mié 9 dic 07:40 PTY: isla despejado (negro), ≤10 km despejado (negro), ≤50 km gris (bajo), rayos <150 km: no",
-  "NHC pyee79: nueva emisión (Wed, 09 Dec 2026 06:30:01 GMT)",
-  "NHC atlsfc24: nueva emisión (Wed, 09 Dec 2026 06:19:17 GMT)",
-  "NHC pyee10: nueva emisión (Wed, 09 Dec 2026 06:30:01 GMT)",
-  "NHC atlsfc72: nueva emisión (Wed, 09 Dec 2026 06:28:23 GMT)",
-  "PMZ117: nueva emisión FZPN28 KNHC 090802",
-  "GFS: ciclo nuevo 20261209 06z",
-  "HYCOM: init nueva 2026120812"
+  "satélite mié 9 dic 22:40 PTY: isla despejado (negro), ≤10 km gris (bajo), ≤50 km gris (bajo), rayos <150 km: no",
+  "NHC atlsfc24: nueva emisión (Wed, 09 Dec 2026 17:01:29 GMT)",
+  "NHC pyee10: nueva emisión (Wed, 09 Dec 2026 17:15:01 GMT)",
+  "NHC atlsfc72: nueva emisión (Wed, 09 Dec 2026 18:48:38 GMT)",
+  "PMZ117: nueva emisión FZPN28 KNHC 100321",
+  "GFS: ciclo nuevo 20261210 00z",
+  "HYCOM: init nueva 2026120912"
  ],
  "satelite": {
   "fuente": "SERVIR.net GOES-19 banda 14 IR + GLM (CATHALAC)",
   "metodo": "soap.php?dir=goes16-ir14 / goes16-glm; extensión del mapa xmin=-121 ymin=-2.2 xmax=-44.9 ymax=33.2",
-  "ir_archivo": "https://www.servir.net//images/imageviewer/goes16/ir14/2026.12.09.12.40.cathalac-goes19-ir14-clouds.png",
-  "ir_utc": "2026-12-09T12:40:00Z",
-  "ir_pty": "mié 9 dic 07:40 PTY",
-  "glm_archivo": "https://www.servir.net//images/imageviewer/goes16/glm/2026.12.09.12.40.cathalac-goes19-glm-clouds.png",
-  "glm_utc": "2026-12-09T12:40:00Z",
-  "glm_pty": "mié 9 dic 07:40 PTY",
+  "ir_archivo": "https://www.servir.net//images/imageviewer/goes16/ir14/2026.12.10.03.40.cathalac-goes19-ir14-clouds.png",
+  "ir_utc": "2026-12-10T03:40:00Z",
+  "ir_pty": "mié 9 dic 22:40 PTY",
+  "glm_archivo": "https://www.servir.net//images/imageviewer/goes16/glm/2026.12.10.03.40.cathalac-goes19-glm-clouds.png",
+  "glm_utc": "2026-12-10T03:40:00Z",
+  "glm_pty": "mié 9 dic 22:40 PTY",
   "km_por_pixel": 4.2,
   "isla_pixel": "despejado (negro)",
-  "max_10km": "despejado (negro)",
+  "max_10km": "gris (bajo)",
   "max_50km": "gris (bajo)",
   "ciudad_pixel": "despejado (negro)",
-  "glm_mas_cercano_km": 360,
-  "glm_mas_cercano": "5.43N 78.46W",
+  "glm_mas_cercano_km": 443,
+  "glm_mas_cercano": "7.09N 75.31W",
   "glm_px_50km": 0,
   "glm_px_150km": 0,
   "nuevo_cuadro": true,
-  "revisado_utc": "2026-12-09T12:42:34Z"
+  "revisado_utc": "2026-12-10T03:40:47Z"
  },
  "nhc": {
   "pyee79": {
@@ -42,70 +41,69 @@
    "archivo": "nhc_pyee79.gif",
    "last_modified": "Wed, 09 Dec 2026 06:30:01 GMT",
    "last_modified_pty": "mié 9 dic 01:30 PTY",
-   "nueva_emision": true,
+   "nueva_emision": false,
    "cambio_utc": "2026-12-09T12:42:34Z"
   },
   "atlsfc24": {
    "titulo": "NHC/TAFB 24 h superficie (más reciente)",
    "url": "https://www.nhc.noaa.gov/tafb_latest/atlsfc24_latestBW.gif",
    "archivo": "nhc_atlsfc24.gif",
-   "last_modified": "Wed, 09 Dec 2026 06:19:17 GMT",
-   "last_modified_pty": "mié 9 dic 01:19 PTY",
+   "last_modified": "Wed, 09 Dec 2026 17:01:29 GMT",
+   "last_modified_pty": "mié 9 dic 12:01 PTY",
    "nueva_emision": true,
-   "cambio_utc": "2026-12-09T12:42:34Z"
+   "cambio_utc": "2026-12-10T03:40:47Z"
   },
   "pyee10": {
    "titulo": "NHC 24 h superficie (fax PYEE10)",
    "url": "https://tgftp.nws.noaa.gov/fax/PYEE10.gif",
    "archivo": "nhc_pyee10.gif",
-   "last_modified": "Wed, 09 Dec 2026 06:30:01 GMT",
-   "last_modified_pty": "mié 9 dic 01:30 PTY",
+   "last_modified": "Wed, 09 Dec 2026 17:15:01 GMT",
+   "last_modified_pty": "mié 9 dic 12:15 PTY",
    "nueva_emision": true,
-   "cambio_utc": "2026-12-09T12:42:35Z"
+   "cambio_utc": "2026-12-10T03:40:48Z"
   },
   "atlsfc72": {
    "titulo": "NHC/TAFB 72 h superficie",
    "url": "https://www.nhc.noaa.gov/tafb_latest/atlsfc72_latestBW.gif",
    "archivo": "nhc_atlsfc72.gif",
-   "last_modified": "Wed, 09 Dec 2026 06:28:23 GMT",
-   "last_modified_pty": "mié 9 dic 01:28 PTY",
+   "last_modified": "Wed, 09 Dec 2026 18:48:38 GMT",
+   "last_modified_pty": "mié 9 dic 13:48 PTY",
    "nueva_emision": true,
-   "cambio_utc": "2026-12-09T12:42:35Z"
+   "cambio_utc": "2026-12-10T03:40:48Z"
   }
  },
  "pmz117": {
   "url": "https://tgftp.nws.noaa.gov/data/raw/fz/fzpn28.knhc.off.pz8.txt",
   "pagina": "https://www.nhc.noaa.gov/text/MIAOFFPZ8.shtml",
-  "encabezado": "FZPN28 KNHC 090802",
-  "emitido": "1202 AM PST Wed Dec 9 2026",
-  "last_modified": "Wed, 09 Dec 2026 08:03:16 GMT",
-  "texto": "PMZ117-092015-\nEast Panama and Colombia including the Gulf of Panama-\n1202 AM PST Wed Dec 9 2026\n\n.TODAY...NW to N winds 10 to 15 kt. Seas 3 to 5 ft. Period 14 \nseconds. Isolated showers and thunderstorms.\n.TONIGHT...N to NE winds 15 to 20 kt Gulf of Panama, and N 10 kt\nElsewhere. Seas 4 to 6 ft. Period 13 seconds. Isolated showers \nand thunderstorms through the night. \n.WED...NE winds 10 to 15 kt, shifting to NW in the afternoon.\nSeas 3 to 5 ft. Period 14 seconds. Isolated showers and \nthunderstorms. \n.WED NIGHT...Gulf of Panama, N to NE winds 10 to 15 kt.\nElsewhere, W to NW winds 10 kt in the evening, becoming variable\nwinds less than 5 kt. Seas 3 to 5 ft in SW swell. Period 14 \nseconds. Scattered showers and isolated thunderstorms.\n.THU...W to NW winds 10 kt. Seas 3 to 5 ft. Period 13 seconds. \n.THU NIGHT...N to NE winds 10 to 15 kt Gulf of Panama, and\nvariable less than 5 kt Elsewhere. Seas 3 to 4 ft. Period 12 \nseconds. \n.FRI...NW winds 10 kt. Seas 3 to 4 ft. Period 12 seconds. \n.FRI NIGHT...NE winds 10 to 15 kt. Seas 3 to 5 ft. Period\n13 seconds. \n.SAT...NE to E winds 10 kt. Seas 3 to 5 ft in SW swell.\nPeriod 13 seconds.\n.SAT NIGHT...NE winds 10 to 15 kt Gulf of Panama, and variable\nless than 5 kt Elsewhere. Seas 3 to 4 ft. Period 13 seconds.",
+  "encabezado": "FZPN28 KNHC 100321",
+  "emitido": "721 PM PST Wed Dec 9 2026",
+  "last_modified": "Thu, 10 Dec 2026 03:21:35 GMT",
+  "texto": "PMZ117-101530-\nEast Panama and Colombia including the Gulf of Panama-\n721 PM PST Wed Dec 9 2026\n\n.TONIGHT...N winds 10 to 15 kt. Seas 3 to 5 ft. Period\n14 seconds. Isolated showers and thunderstorms.\n.THU...NW to N winds 10 kt. Seas 3 to 5 ft. Period 14 seconds.\nScattered showers and isolated thunderstorms through the day. \n.THU NIGHT...N to NE winds 10 to 15 kt Gulf of Panama, and\nvariable less than 5 kt Elsewhere. Seas 3 to 5 ft. Period 13 seconds.\nIsolated showers and thunderstorms.\n.FRI...Gulf of Panama, N to NE winds 10 kt. Elsewhere, variable\nwinds less than 5 kt, becoming W to NW 10 kt in the afternoon.\nSeas 3 to 5 ft in SW swell. Period 13 seconds. Isolated showers\nand thunderstorms.\n.FRI NIGHT...N to NE winds 10 kt. Seas 3 to 5 ft in SW swell. \nPeriod 14 seconds. \n.SAT...N winds 10 kt. Seas 3 to 5 ft in SW swell. Period 14 \nseconds.\n.SAT NIGHT...N to NE winds 10 kt. Seas 3 to 5 ft in SW swell. \nPeriod 15 seconds. \n.SUN...N to NE winds 10 to 15 kt Gulf of Panama, and variable\nless than 5 kt Elsewhere. Seas 3 to 5 ft. Period 14 seconds. \n.SUN NIGHT...N to NE winds 10 kt Gulf of Panama, and variable\nless than 5 kt Elsewhere. Seas 3 to 5 ft in SW swell. Period 16 \nseconds.\n.MON...SW to W winds 10 kt. Seas 3 to 5 ft in SW swell.\nPeriod 16 seconds.\n.MON NIGHT...N to NE winds 10 kt Gulf of Panama, and variable\nless than 5 kt Elsewhere. Seas 3 to 5 ft in SW swell. Period\n18 seconds.",
   "nueva_emision": true,
   "nota": "La zona PMZ117 incluye la costa de Colombia: 'mares 3–5 ft' es para toda la zona, no una medida en la ruta Amador–Contadora. Comparar con GFS-Wave Hs en la ruta."
  },
  "modelos": {
-  "revisado_utc": "2026-12-09T12:42:26Z",
+  "revisado_utc": "2026-12-10T03:40:38Z",
   "errores": [
-   "HYCOM 2026120812: 4 pasos fallaron (tau 39: [Errno -90] NetCDF: file not found: 'https://tds.hycom.org/thredds/dodsC/datasets/ESPC-D-V02/data/forecasts/US05)"
+   "HYCOM 2026120912: 1 pasos fallaron (tau 39: [Errno -90] NetCDF: file not found: 'https://tds.hycom.org/thredds/dodsC/datasets/ESPC-D-V02/data/forecasts/US05)"
   ],
-  "gfs_mas_nuevo": "20261209 06z",
-  "hycom_mas_nuevo": "2026120812"
+  "gfs_mas_nuevo": "20261210 00z",
+  "hycom_mas_nuevo": "2026120912"
  },
  "modelo_ciclos": {
-  "gfs": "2026120906",
-  "hycom": "2026120812",
-  "ventana_base": "GFS 2026120906 + GFS-Wave mismo ciclo + HYCOM 2026120812",
-  "ventana_calculada_utc": "2026-12-09T12:43:31Z"
+  "gfs": "2026121000",
+  "hycom": "2026120912",
+  "ventana_base": "GFS 2026121000 + GFS-Wave mismo ciclo + HYCOM 2026120912",
+  "ventana_calculada_utc": "2026-12-10T03:41:10Z"
  },
- "ultimo_cambio_utc": "2026-12-09T12:42:26Z",
+ "ultimo_cambio_utc": "2026-12-10T03:40:38Z",
  "ultimo_cambio": [
-  "satélite mié 9 dic 07:40 PTY: isla despejado (negro), ≤10 km despejado (negro), ≤50 km gris (bajo), rayos <150 km: no",
-  "NHC pyee79: nueva emisión (Wed, 09 Dec 2026 06:30:01 GMT)",
-  "NHC atlsfc24: nueva emisión (Wed, 09 Dec 2026 06:19:17 GMT)",
-  "NHC pyee10: nueva emisión (Wed, 09 Dec 2026 06:30:01 GMT)",
-  "NHC atlsfc72: nueva emisión (Wed, 09 Dec 2026 06:28:23 GMT)",
-  "PMZ117: nueva emisión FZPN28 KNHC 090802",
-  "GFS: ciclo nuevo 20261209 06z",
-  "HYCOM: init nueva 2026120812"
+  "satélite mié 9 dic 22:40 PTY: isla despejado (negro), ≤10 km gris (bajo), ≤50 km gris (bajo), rayos <150 km: no",
+  "NHC atlsfc24: nueva emisión (Wed, 09 Dec 2026 17:01:29 GMT)",
+  "NHC pyee10: nueva emisión (Wed, 09 Dec 2026 17:15:01 GMT)",
+  "NHC atlsfc72: nueva emisión (Wed, 09 Dec 2026 18:48:38 GMT)",
+  "PMZ117: nueva emisión FZPN28 KNHC 100321",
+  "GFS: ciclo nuevo 20261210 00z",
+  "HYCOM: init nueva 2026120912"
  ]
 }

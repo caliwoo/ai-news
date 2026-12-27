@@ -1,4 +1,5 @@
 {{ define "main" }}
+  <p class="home-archive"><a href="{{ "archive/" | relURL }}">All Editions / Index →</a></p>
   {{ with (index .Site.RegularPages.ByDate.Reverse 0) }}
     {{ partial "digest.html" . }}
   {{ else }}

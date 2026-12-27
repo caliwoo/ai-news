@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Date.Format "2 January 2006" }} · {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else if eq .Section "archive" }}All Editions / Index · {{ .Site.Title }}{{ else }}{{ .Date.Format "2 January 2006" }} · {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="icon" href="{{ "img/favicon.svg" | relURL }}" type="image/svg+xml">
@@ -21,6 +21,7 @@
         <span class="wordmark-rule" aria-hidden="true"></span>
         <span class="wordmark-sub">Daily Digest</span>
       </a>
+      <a class="masthead-archive" href="{{ "archive/" | relURL }}"{{ if eq .Section "archive" }} aria-current="page"{{ end }}>All Editions / Index</a>
     </div>
   </header>
   <div class="frame">

@@ -5,6 +5,7 @@ Public archive of Cali’s weekday morning AI newsletter digest.
 - **Live site:** https://caliwoo.github.io/ai-news/
 - Each edition lives at `https://caliwoo.github.io/ai-news/YYYY-MM-DD/`
 - The home page shows the newest edition. The menu lists every day, newest first.
+- **All Editions / Index:** https://caliwoo.github.io/ai-news/archive/ lists every published edition with its date and title, newest first. Hugo generates it automatically.
 - When an audio summary exists, the page includes a play button that points at that day’s MP3, usually `https://caliwoo.github.io/cali-audio/ai-news/ai-news-YYYY-MM-DD.mp3`.
 
 This is a Hugo site. Source is on `main`. The built site is published to the `gh-pages` branch, which GitHub Pages serves.

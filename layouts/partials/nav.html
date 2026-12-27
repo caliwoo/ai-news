@@ -8,6 +8,7 @@
 {{ end }}
 <nav class="dateline" aria-label="Editions by date">
   <p class="dateline-label">Editions</p>
+  <p class="dateline-archive"><a href="{{ "archive/" | relURL }}">All Editions / Index</a></p>
   <ul>
     {{ range .Site.RegularPages.ByDate.Reverse }}
       {{ $id := .Date.Format "2006-01-02" }}

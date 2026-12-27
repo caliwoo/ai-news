@@ -1,0 +1,21 @@
+{{ define "main" }}
+  {{ $editions := where .Site.RegularPages "Section" "digest" }}
+  <article class="digest archive">
+    <header class="digest-head">
+      <p class="digest-date">{{ len $editions }} editions · Newest first</p>
+      <h1 class="digest-title">All Editions / Index</h1>
+    </header>
+    <ol class="archive-list">
+      {{ range $editions.ByDate.Reverse }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Monday, January 2, 2006" }}</time>
+            <span>{{ .Title }}</span>
+          </a>
+        </li>
+      {{ else }}
+        <li>No editions have been published yet.</li>
+      {{ end }}
+    </ol>
+  </article>
+{{ end }}

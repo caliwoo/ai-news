@@ -132,7 +132,7 @@ print(f"Wrote {dest}")
 PY
 
 echo "Building site..."
-hugo --minify --cleanDestinationDir
+hugo --minify --cleanDestinationDir --buildFuture
 
 # Keep GitHub Pages from running Jekyll over the built files.
 touch "$ROOT/public/.nojekyll"
